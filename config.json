@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "cloudposse/github-action-release-branch-manager",
+    "synced_tag": "2.0.0",
+    "synced_commit": "d1eac0bfdfcf2c3e2c1a9669a6c5783a448bee65",
+    "archived": false
+  }
+}
